@@ -1,6 +1,6 @@
 # Compteur Tricot
 
-Compteur de rangs de tricot à la voix, pensé pour l'iPhone.
+Compteur de rangs de tricot à la voix, pensé pour l'iPad et l'iPhone.
 
 - Dis le numéro du rang (« douze », « rang douze ») : il est noté tout de suite, sans confirmation.
 - « suivant » ou « plus un » : rang suivant. « annule » ou « oups » : efface le dernier.
